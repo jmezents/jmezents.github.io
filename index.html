@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: replace every [LAST NAME] and [EMAIL] in this file -->
+<title>Julia [LAST NAME] | Economics, UC Davis</title>
+<meta name="description" content="Julia [LAST NAME], graduate student in economics at UC Davis.">
+<style>
+:root{--side:#20382d;--side-text:#edf2ea;--ink:#1d2420;--soft:#56615a;--line:#d9dfd9;--accent:#7a4a26;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3","Segoe UI",system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid #c98b4f;outline-offset:3px}
+.side{position:fixed;inset:0 auto 0 0;width:250px;background:var(--side);color:var(--side-text);padding:56px 30px 28px;display:flex;flex-direction:column}
+.side a{color:inherit;text-decoration:none}
+.brand{font:600 25px/1.2 Georgia,serif}
+nav{margin-top:44px;display:flex;flex-direction:column}
+nav a{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.foot{margin-top:auto;font-size:14px;color:#bccbc0}
+main{margin-left:250px;padding:72px 64px}
+section{max-width:760px;margin-bottom:72px}
+.js section{display:none;margin:0}
+.js section.on{display:block}
+h1,h2{font-family:Georgia,serif;line-height:1.2;margin:0 0 14px;font-weight:600}
+h1{font-size:40px}h2{font-size:32px}
+h3{font-size:20px;line-height:1.35;margin:0 0 4px}
+p{margin:0 0 14px}
+.home{display:grid;grid-template-columns:250px 1fr;gap:44px;align-items:start}
+.photo{aspect-ratio:4/5;background:#e6ece4;display:grid;place-items:center;color:var(--soft);overflow:hidden;font-size:15px}
+.photo>*{grid-area:1/1}
+.photo img{width:100%;height:100%;object-fit:cover}
+.role{color:var(--soft)}
+.paper{padding:22px 0;border-top:1px solid var(--line)}
+.paper p:last-child{margin:0}
+.status{color:var(--soft);font-size:15px}
+@media(max-width:820px){
+.side{position:static;width:auto;padding:24px 22px 14px}
+nav{margin-top:14px;flex-direction:row;flex-wrap:wrap;column-gap:22px}
+nav a{border:0;padding:8px 0}
+.foot{display:none}
+main{margin:0;padding:36px 22px}
+.home{grid-template-columns:1fr;gap:26px}
+.photo{max-width:230px;width:100%}
+h1{font-size:33px}h2{font-size:28px}}
+</style>
+</head>
+<body>
+<header class="side">
+  <a class="brand" href="#home">Julia<br>[LAST NAME]</a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a>
+    <a href="cv.pdf">CV</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="foot">© 2026 Julia [LAST NAME]</div>
+</header>
+
+<main>
+  <section id="home">
+    <div class="home">
+      <!-- Upload a portrait named photo.jpg next to this file and it appears here -->
+      <div class="photo"><span>photo.jpg</span><img src="photo.jpg" alt="Portrait of Julia [LAST NAME]" onerror="this.remove()"></div>
+      <div>
+        <h1>Julia [LAST NAME]</h1>
+        <p class="role">Graduate student in economics<br>University of California, Davis</p>
+        <p>I work on agricultural and environmental economics, with an interest in international economics. My thesis studies how temperature affects avocado yields in Mexico.</p>
+        <p><a href="mailto:[EMAIL]">[EMAIL]</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="paper">
+      <h3>Ripe for Change? Climate Adaptation in Perennial Agriculture</h3>
+      <p class="status">Thesis paper, in progress</p>
+      <p>Studies the effects of temperature on avocado yields in Mexico and what they mean for climate adaptation in perennial crops.</p>
+    </div>
+    <div class="paper">
+      <h3>Wildfire Exposure and Net Migration in California</h3>
+      <p class="status">Research project</p>
+      <p>Examines how wildfire exposure relates to county-level net migration, combining IRS migration records, PRISM climate data and CAL FIRE data in difference-in-differences and event study models.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:[EMAIL]">[EMAIL]</a></p>
+    <p>University of California, Davis<br>One Shields Avenue<br>Davis, CA 95616</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a graduate student in economics at UC Davis. My work spans econometrics, microeconomic theory, and applied agricultural and environmental economics.</p>
+    <!-- EDIT: add a sentence or two about your background and life outside research -->
+    <p>[A SENTENCE OR TWO ABOUT YOU]</p>
+  </section>
+</main>
+<script>
+document.documentElement.classList.add('js');
+function show(){
+  var id=location.hash.slice(1)||'home',s=[].slice.call(document.querySelectorAll('section'));
+  if(!s.some(function(x){return x.id===id}))id='home';
+  s.forEach(function(x){x.classList.toggle('on',x.id===id)});
+  document.querySelectorAll('nav a').forEach(function(a){
+    a.getAttribute('href')==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
